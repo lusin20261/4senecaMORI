@@ -7,7 +7,9 @@ while True:
     print("¿Qué operación deseas realizar?")
     print("1. sumar")
     print("2. resta")
-    print("3. Salir")
+    print("3. multiplicación")
+    print("4. divicón")
+    print("5. salir")
     print("-------------------------------")
 
     opcion = input("elige una opción: ")
@@ -27,8 +29,9 @@ while True:
         print("El resultado de la resta es:".num1 - num2)
 
     elif opcion == "3":
-        print("¡Gracias por usar la calculadora!")
-        break
+        num1 = input("Ingresa el primer número: ")
+        num1 = int(num1)
+        nun2 = input
 
     else:
         print("Opción incorrecta. Intenta nuevamente.")
